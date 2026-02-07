@@ -1,0 +1,30 @@
+﻿  main.cpp
+D:\Modeli\main.cpp(81,17): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(82,17): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(86,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(87,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(88,13): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(89,13): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(340,57): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(341,59): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(342,56): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(439,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(440,23): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(441,22): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(445,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(446,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(447,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(451,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(452,22): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(453,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(457,24): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(463,64): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(467,36): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Modeli\main.cpp(619,23): warning C4244: '=': conversion from 'const int' to 'float', possible loss of data
+D:\Modeli\main.cpp(620,24): warning C4244: '=': conversion from 'const int' to 'float', possible loss of data
+D:\Modeli\main.cpp(624,9): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+D:\Modeli\main.cpp(623,9): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  shader.hpp
+  Generating Code...
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  Sablon.vcxproj -> D:\Modeli\x64\Debug\3dEarthquakeSim.exe
